@@ -13,7 +13,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v5
         with:
-          go-version: '1.23'
+          go-version-file: go.mod
 
       # 只用 go.mod 里声明的已发布依赖，与下游 go get 拿到的形态一致。
       - name: Build
